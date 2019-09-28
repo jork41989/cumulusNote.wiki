@@ -4,4 +4,4 @@ Welcome to the cumulusNote wiki!
 
 CumulusNote Live
 
-* 
+* [Schema](https://github.com/jork41989/cumulusNote/wiki/schema)
