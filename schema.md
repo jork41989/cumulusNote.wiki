@@ -2,4 +2,6 @@
 
 ## users
 
-|**column name|**data type**|**details**|
+|**column name**|**data type**|**details**|
+| ------------- | :---------: | :-------: |
+|id             | intiger     | not null, primary key|
