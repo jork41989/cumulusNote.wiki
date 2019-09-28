@@ -1,0 +1,1 @@
+cumulusNote, a SoundCloud clone, a social media application that allows users to publicly share songs of their creation and playlists 
