@@ -28,10 +28,10 @@
 |created_at |	datetime	| not null|
 |updated_at |	datetime	| not null|
 
-*index on user_id
-*index on name, unique: true
-*index on url, unique: true
-*user_id references users
+* index on user_id
+* index on name, unique: true
+* index on url, unique: true
+* user_id references users
 
 
 ## comments
@@ -47,8 +47,8 @@
 |created_at |	datetime	| not null|
 |updated_at |	datetime	| not null|
 
-*index on user_id
-*user_id references users
+* index on user_id
+* user_id references users
 
 
 
