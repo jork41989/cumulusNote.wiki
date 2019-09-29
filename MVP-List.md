@@ -6,7 +6,7 @@ cumulusNote, a SoundCloud clone, a social media application that allows users to
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (creating songs and comments)
 
 ### 3. Songs
 
