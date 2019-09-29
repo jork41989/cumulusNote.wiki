@@ -23,13 +23,11 @@
 |id             | intiger     | not null, primary key|
 |name	| string      | not null, indexed, unique|
 |user_id |	intiger	| not null, foreign key|
-|length |	string	| not null|
-|url |	string	| not null, unique|
 |created_at |	datetime	| not null|
 |updated_at |	datetime	| not null|
 
 * index on user_id
-* index on name, unique: true
+* index on name
 * index on url, unique: true
 * user_id references users
 
