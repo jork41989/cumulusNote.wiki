@@ -1,8 +1,8 @@
 cumulusNote, a SoundCloud clone, a social media application that allows users to publicly share songs of their creation and for other users to playback those songs and comment on them. 
 
-# 1. Hosting on Heroku
+## 1. Hosting on Heroku
 
-# 2. New account creation, login, and guest/demo login
+## 2. New account creation, login, and guest/demo login
 
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
