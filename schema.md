@@ -39,7 +39,6 @@
 |id             | intiger     | not null, primary key|
 |body	| string      | not null|
 |user_id |	intiger	| not null, foreign key|
-|sub_comment |	intiger	| not null, foreign key|
 |parent_comment |	intiger	| not null, foreign key|
 |song_id |	intiger	| not null, foreign key|
 |created_at |	datetime	| not null|
