@@ -21,14 +21,13 @@
 |**column name**|**data type**|**details**|
 | ------------- |:----------:|:-------|
 |id             | intiger     | not null, primary key|
-|name	| string      | not null, indexed, unique|
-|user_id |	intiger	| not null, foreign key|
+|name	| string      | not null, indexed|
+|user_id |	intiger	| not null, indexed, foreign key|
 |created_at |	datetime	| not null|
 |updated_at |	datetime	| not null|
 
 * index on user_id
 * index on name
-* index on url, unique: true
 * user_id references users
 
 
@@ -38,13 +37,15 @@
 | ------------- |:----------:|:-------|
 |id             | intiger     | not null, primary key|
 |body	| string      | not null|
-|user_id |	intiger	| not null, foreign key|
-|parent_comment |	intiger	| not null, foreign key|
-|song_id |	intiger	| not null, foreign key|
+|user_id |	intiger	| not null, indexed, foreign key|
+|parent_comment |	intiger	| not null, indexed, foreign key|
+|song_id |	intiger	| not null, indexed,  foreign key|
 |created_at |	datetime	| not null|
 |updated_at |	datetime	| not null|
 
 * index on user_id
+* index on parent_comment
+* index on song_id 
 * user_id references users
 
 
