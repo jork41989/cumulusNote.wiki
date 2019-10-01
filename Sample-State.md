@@ -50,7 +50,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    songForm: ["Song needs title!"],
   },
   session: { currentUserId: 25 }
 }
