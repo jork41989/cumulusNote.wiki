@@ -1,48 +1,47 @@
 ```JS
 {
   entities: {
-    chirps: {
+    songs: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        title: "Get Off of My Cloud",
+        userId: 25,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        title: "Cloud Nine",
         authorId: 25,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+        title: "Stuck Inside a Cloud",
         authorId: 11,
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        username: "Marshmallow",
+        songIds: [1, 2],        
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "Cloud Walkers",
+        songIds: [3]
       }
     },
-    chirpLikes: {
+    comments: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        commentId: 11,
+        songId: 1,
       },
       11: {
-        likerId: 25,
-        chirpId: 1,
+        commentId: 25,
+        songId: 1,
       },
       12: {
-        likerId: 25,
-        chirpId: 3,
+        commentId: 25,
+        songId: 3,
       },
     }
   },
