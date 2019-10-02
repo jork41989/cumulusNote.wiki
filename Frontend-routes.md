@@ -12,6 +12,6 @@ The following routes, defined in App, will render components between NavBar and 
 * /
   * Splash
 * /login
-  *SessionForm
+  * SessionForm
 * /signup
-  *SessionForm
+  * SessionForm
