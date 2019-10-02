@@ -10,12 +10,12 @@
       2: {
         id: 2,
         title: "Cloud Nine",
-        authorId: 25,
+        userId: 25,
       },
       3: {
         id: 3,
         title: "Stuck Inside a Cloud",
-        authorId: 11,
+        userId: 11,
       }
     },
     users: {
