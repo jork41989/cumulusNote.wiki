@@ -15,3 +15,13 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
+* /users/:userId
+  * profileComponent
+  * SongIndex
+    * SongIndexItem
+* /songs/new
+    * SongForm
+* /songs/:songId
+  * SongShow
+* /songs/:songId/edit
+  * SongFrom
