@@ -7,18 +7,21 @@
         title: "Get Off of My Cloud",
         userId: 25,
         songFile: 'https://s3.amazonaws.com/CumulusNote/Get_off_my_cloud.mp3',
+        Comments: [11, 25]
       },
       2: {
         id: 2,
         title: "Cloud Nine",
         userId: 25,
         songFile: 'https://s3.amazonaws.com/CumulusNote/Cloud_Nine.mp3',
+        Comments: []
       },
       3: {
         id: 3,
         title: "Stuck Inside a Cloud",
         userId: 11,
         songFile: 'https://s3.amazonaws.com/CumulusNote/Stuck_Inside_a_Cloud.mp3',
+        Comments: [26]
       }
     },
     users: {
@@ -37,14 +40,17 @@
       10: {
         commentId: 11,
         songId: 1,
+        body: ""
       },
       11: {
         commentId: 25,
         songId: 1,
+        body: ""
       },
       12: {
-        commentId: 25,
+        commentId: 26,
         songId: 3,
+        body: ""
       },
     }
   },
