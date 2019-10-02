@@ -38,19 +38,22 @@
     },
     comments: {
       10: {
-        commentId: 11,
+        id: 10,
         songId: 1,
-        body: ""
+        body: "Nice Song",
+        userId: 11,
       },
       11: {
-        commentId: 25,
+        id: 11,
         songId: 1,
-        body: ""
+        body: "Meh it was ok",
+        userId: 25,
       },
       12: {
-        commentId: 26,
+        id: 12,
         songId: 3,
-        body: ""
+        body: "Cool song dude",
+        userId: 11,
       },
     }
   },
