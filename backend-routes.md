@@ -16,7 +16,7 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## songs
+### songs
 
 * GET /api/songs -  returns relevant songs (filtered by data/params)
 * GET /api/songs/:id - returns song
@@ -24,6 +24,6 @@
 * PATCH /api/songs/:id - edit a song
 * DELETE /api/songs/:id - remove a song
 
-## comments
+### comments
 * POST /api/songs/:id/comments - creates a comment
 * DELETE /api/songs/:id/comments - remove a comment
