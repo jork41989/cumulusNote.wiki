@@ -19,11 +19,11 @@
 ### songs
 
 * GET /api/songs -  returns relevant songs (filtered by data/params)
-* GET /api/songs/:id - returns song
+* GET /api/songs/:id - returns song and its comments
 * POST /api/songs - creates a song
 * PATCH /api/songs/:id - edit a song
 * DELETE /api/songs/:id - remove a song
 
 ### comments
 * POST /api/songs/:id/comments - creates a comment
-* DELETE /api/songs/:id/comments - remove a comment
+* DELETE /api/comments/:id - remove a comment
